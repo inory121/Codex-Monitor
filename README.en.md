@@ -19,6 +19,24 @@ You need Windows 10 or 11 x64, .NET Framework 4.8, Node.js 22 or later on your P
 
 For statistics alone, launch `Codex Monitor.exe` directly. Right-click the window to select a chat or toggle launch at sign-in. Run setup again after moving the repository or updating the desktop app.
 
+## Optional: Expand the GPT-6.3 Astra effective context window to 828,400
+
+**Verified on Windows desktop with `gpt-6.3-astra`.** Increasing the configured window from 272,000 to 872,000 raised the effective capacity of the same chat from 258,400 to **828,400** (about 3.21×). After a restart and one new message, the session log and monitor agreed on the capacity. The monitor showed `86,278 / 828,400` (10.4%) with the bridge connected.
+
+1. Back up `%USERPROFILE%\.codex\config.toml`, then open the original file in a text editor.
+2. Add the following line at the top level, before the first `[table]` header. If the key already exists, edit its value in place to avoid a duplicate key.
+
+   ```toml
+   model_context_window = 872000
+   ```
+
+3. Save the file, fully quit ChatGPT including its tray instance, and double-click **ChatGPT 桥接版** on the desktop. You can leave the automatic compaction threshold unchanged. No rebuild is needed.
+4. Open a local GPT-6.3 Astra chat, send a short message, and wait for the statistics to refresh. Check the denominator in the monitor or inspect `info.model_context_window` in the latest `token_count` event.
+
+The tested client used 95% of the configured window, giving `872,000 × 0.95 = 828,400`. The test confirmed the reported capacity without filling the entire window. This is a global Codex setting. Limits can vary by model and client version. See the [Codex configuration reference](https://developers.openai.com/codex/config-reference/).
+
+**To revert**, restore the previous value or remove the line if the key was originally absent. Save and restart the bridge version.
+
 ## Build and test
 
 - Run `.\build.ps1` to build `Codex Monitor.exe` with the Windows .NET Framework x64 C# compiler.
