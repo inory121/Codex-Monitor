@@ -1,5 +1,7 @@
 # Codex Monitor
 
+**简体中文** · [English](README.en.md)
+
 <img src="CodexMonitor.png" width="88" alt="Codex Monitor">
 
 Windows x64 的 WPF 悬浮窗。跟随桌面端当前本地聊天，显示上下文估算值、累计输入输出、缓存命中率，支持锁定会话、记住位置和最小化到托盘。通过桌面端自己的 App Server 手动压缩，不操作输入框。
