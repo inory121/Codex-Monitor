@@ -1,0 +1,8 @@
+/bin/
+/logs/
+/work/
+node_modules/
+*.log
+*.zip
+.env
+.env.*

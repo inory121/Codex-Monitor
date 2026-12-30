@@ -1,0 +1,11 @@
+{
+  "name": "codex-context-compact",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Model-requested context compaction for the Windows Codex desktop app.",
+  "license": "Apache-2.0",
+  "repository": { "type": "git", "url": "https://github.com/haoranliu66/codex-context-compact.git" },
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node src/server.mjs", "test": "node --test test/*.test.mjs", "doctor": "node src/doctor.mjs", "smoke:native": "node test/native-smoke.mjs", "smoke:continuation": "node test/native-continuation.mjs", "probe:active": "node test/active-compaction-probe.mjs" }
+}

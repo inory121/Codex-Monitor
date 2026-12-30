@@ -1,0 +1,9 @@
+*.log
+*.sqlite*
+*.jsonl
+*.zip
+bridge-settings.json
+endpoint.json
+IntegratedProbe.exe
+.env*
+__pycache__/

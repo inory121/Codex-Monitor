@@ -1,0 +1,8 @@
+# Independent MCP mode for an existing host-provided App Server control socket.
+[mcp_servers.context_compact]
+command = "node"
+args = ["D:/codex-context-compact/src/server.mjs"]
+
+[mcp_servers.context_compact.env]
+COMPACTION_APP_SERVER_SOCKET = "C:/path/to/app-server-control.sock"
+CODEX_CLI_PATH = "C:/path/to/codex.exe"
