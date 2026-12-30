@@ -8,6 +8,8 @@ Codex Monitor is a floating WPF window for Windows x64. It follows the local cha
 
 Manual compaction uses the desktop app’s own App Server connection. It leaves the message composer untouched. The monitor interface is in Simplified Chinese.
 
+<img src="docs/images/codex-monitor.png" width="316" alt="Codex Monitor showing context usage, bridge status, and token statistics with the chat name hidden">
+
 ## Install
 
 You need Windows 10 or 11 x64, .NET Framework 4.8, Node.js 22 or later on your PATH, and a ChatGPT desktop installation that includes `resources/codex.exe`.

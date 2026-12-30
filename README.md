@@ -6,6 +6,8 @@
 
 Windows x64 的 WPF 悬浮窗。跟随桌面端当前本地聊天，显示上下文估算值、累计输入输出、缓存命中率，支持锁定会话、记住位置和最小化到托盘。通过桌面端自己的 App Server 手动压缩，不操作输入框。
 
+<img src="docs/images/codex-monitor.png" width="316" alt="Codex Monitor 悬浮窗，显示上下文占用、桥接状态和 Token 统计，会话名称已隐藏">
+
 ## 安装
 
 1. 将整个仓库放到固定目录。需要 Windows 10/11 x64、.NET Framework 4.8、Node.js 22+ 和带有 resources/codex.exe 的 ChatGPT 桌面版。EXE 未签名，可先检查源码并运行下方构建命令。
